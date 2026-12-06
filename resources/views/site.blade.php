@@ -297,7 +297,7 @@ form .hint{font-size:13px;color:var(--mute)}
 <ul class="cl">
 <li><a class="cc" href="https://wa.me/6283172181333" target="_blank" rel="noopener"><span class="ci wa"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span><span class="ct2"><small>WhatsApp</small><b>+62 831-7218-1333</b></span><span class="go" aria-hidden="true">&rarr;</span></a></li>
 <li><a class="cc" href="mailto:rakitdilab@gmail.com"><span class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span><span class="ct2"><small>Email</small><b>rakitdilab@gmail.com</b></span><span class="go" aria-hidden="true">&rarr;</span></a></li>
-<li><a class="cc" href="https://www.instagram.com/rakitdilab/" target="_blank" rel="noopener"><span class="ci"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span><span class="ct2"><small>Instagram</small><b>@rakitdilab</b></span><span class="go" aria-hidden="true">&rarr;</span></a></li>
+<li><a class="cc" href="https://www.instagram.com/rakitdilabjaya/" target="_blank" rel="noopener"><span class="ci"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span><span class="ct2"><small>Instagram</small><b>@rakitdilabjaya</b></span><span class="go" aria-hidden="true">&rarr;</span></a></li>
 </ul>
 <div class="qr"><img src="/img/qr.png" alt="QR WhatsApp Rakit Labs"><p><b><span class="i">Chat lebih cepat</span><span class="e">Chat faster</span></b><span class="i">Pindai dengan kamera HP untuk langsung chat WhatsApp.</span><span class="e">Scan with your phone camera to chat on WhatsApp.</span></p></div>
 </div>
@@ -317,7 +317,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wra
 </style>
 <footer><div class="w">
 <p><b style="color:#fff">Rakit<span style="color:var(--yel)">Labs</span></b> · <span class="i">Konsultan teknologi · aplikasi, website, sistem bisnis, dan AI</span><span class="e">Technology consultants · apps, websites, business systems and AI</span></p>
-<p class="fc"><a href="https://wa.me/6283172181333" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> +62 831-7218-1333</a><a href="mailto:rakitdilab@gmail.com"><svg class="mi" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg> rakitdilab@gmail.com</a><a href="https://www.instagram.com/rakitdilab/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @rakitdilab</a></p>
+<p class="fc"><a href="https://wa.me/6283172181333" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> +62 831-7218-1333</a><a href="mailto:rakitdilab@gmail.com"><svg class="mi" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg> rakitdilab@gmail.com</a><a href="https://www.instagram.com/rakitdilabjaya/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @rakitdilabjaya</a></p>
 </div></footer>
 
 <style>
