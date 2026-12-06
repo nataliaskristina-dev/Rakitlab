@@ -1,0 +1,21 @@
+[2026-12-06 04:09:24] local.ERROR: filemtime(): stat failed for D:\Repositori\rakitlabjaya2\.env {"exception":"[object] (ErrorException(code: 0): filemtime(): stat failed for D:\\Repositori\\rakitlabjaya2\\.env at D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Foundation/Console/ServeCommand.php:159)
+[stacktrace]
+#0 D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(267): Illuminate/Foundation/Bootstrap/HandleExceptions->handleError(2, 'filemtime(): st...', 'D://Repositori//r...', 159)
+#1 [internal function]: Illuminate/Foundation/Bootstrap/HandleExceptions->{closure:Illuminate/Foundation/Bootstrap/HandleExceptions::forwardsTo():266}(2, 'filemtime(): st...', 'D://Repositori//r...', 159)
+#2 D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Foundation/Console/ServeCommand.php(159): filemtime('D://Repositori//r...')
+#3 D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Foundation/Console/ServeCommand->handle()
+#4 D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#5 D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#6 D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#7 D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#8 D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#9 D:/Repositori/rakitlabjaya2/vendor/symfony/console/Command/Command.php(313): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Laravel/Pao/Laravel/PaoOutputStyle))
+#10 D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Laravel/Pao/Laravel/PaoOutputStyle))
+#11 D:/Repositori/rakitlabjaya2/vendor/symfony/console/Application.php(1203): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#12 D:/Repositori/rakitlabjaya2/vendor/symfony/console/Application.php(433): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Foundation/Console/ServeCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#13 D:/Repositori/rakitlabjaya2/vendor/symfony/console/Application.php(228): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#14 D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#15 D:/Repositori/rakitlabjaya2/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#16 D:/Repositori/rakitlabjaya2/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#17 {main}
+"} 
