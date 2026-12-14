@@ -1,0 +1,9 @@
+// Konfigurasi Cloudflare Workers untuk situs statis Rakit Labs.
+// "name" harus sama persis dengan nama Worker di dashboard Cloudflare.
+{
+  "name": "maranatha",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  }
+}

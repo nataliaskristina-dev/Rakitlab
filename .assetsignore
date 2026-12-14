@@ -1,0 +1,7 @@
+# File yang tidak ikut diunggah sebagai bagian dari situs.
+.git
+.gitignore
+.gitattributes
+.assetsignore
+wrangler.jsonc
+README.md
