@@ -11,7 +11,7 @@ class ExampleTest extends TestCase
         $response = $this->get('/');
 
         $response->assertOk();
-        $response->assertSee('Rakit Labs');
+        $response->assertSee('RakitdiLabs');
         $response->assertSee('/img/hero-a.jpg', false);
         $response->assertSee('wa.me/6283172181333', false);
     }

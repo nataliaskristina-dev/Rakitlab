@@ -4,17 +4,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rakit Labs</title>
+<title>RakitdiLabs</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="Rakit Labs bantu bikin aplikasi, website, sistem kantor, dashboard, dan chatbot AI untuk usaha Anda. Coba dulu prototipenya, cocok baru lanjut.">
+<meta name="description" content="RakitdiLabs bantu bikin aplikasi, website, sistem kantor, dashboard, dan chatbot AI untuk usaha Anda. Coba dulu prototipenya, cocok baru lanjut.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap">
 <style>
 /* VOICE  studio kecil yang percaya diri: tenang, langsung, tanpa jargon
    IDEA   meja kerja tukang rakit: tampilan aplikasi yang sudah jadi ditumpuk di atas meja gelap, lampu oranye
-   PICTURE tumpukan tiga layar aplikasi buatan Rakit Labs, miring di atas lingkaran oranye
+   PICTURE tumpukan tiga layar aplikasi buatan RakitdiLabs, miring di atas lingkaran oranye
    COLOUR tema ungu-magenta: hero gradasi #2E0B5E ke #F0405E, aksen pink-oranye, kuning #FFC93C untuk dekorasi, konten putih
    TYPE   Outfit untuk judul, Inter untuk teks
    LAYOUT laptop: judul kiri, tumpukan layar kanan; HP: judul, gambar, tombol */
@@ -51,7 +51,7 @@ h2{font-size:clamp(30px,4vw,44px)}
 @media(max-width:1040px){.links{display:none}.nav .w{justify-content:space-between}.logo{flex:1}}
 </style>
 <header class="nav"><div class="w">
-<a class="logo" href="#top">Rakit<b>Labs</b></a>
+<a class="logo" href="#top">Rakitdi<b>Labs</b></a>
 <nav class="links" aria-label="Menu">
 <a href="#layanan"><span class="i">Layanan</span><span class="e">Services</span></a>
 <a href="#karya"><span class="i">Portofolio</span><span class="e">Portfolio</span></a>
@@ -87,7 +87,7 @@ h2{font-size:clamp(30px,4vw,44px)}
 <div class="txt">
 <h1><span class="i">Butuh sistem atau aplikasi? <span class="k">Kami buatkan.</span></span><span class="e">Need a system or an app? <span class="k">We build it.</span></span></h1>
 <p class="role"><span class="i">Konsultan teknologi &amp; AI untuk bisnis</span><span class="e">Technology &amp; AI consultants for business</span></p>
-<p class="lead"><span class="i">Excel di mana-mana, chat menumpuk, laporan selalu telat? Kami bantu cari sumber masalahnya, lalu buatkan aplikasi, website, sistem kantor, atau AI yang pas untuk usaha Anda. Coba dulu prototipenya, cocok baru lanjut.</span><span class="e">Rakit Labs is both a consultancy and a build team. We help map your business problems, then build the apps, websites, office systems and AI solutions that replace scattered spreadsheets, overflowing chats and late reports. You try the prototype first, then decide.</span></p>
+<p class="lead"><span class="i">Excel di mana-mana, chat menumpuk, laporan selalu telat? Kami bantu cari sumber masalahnya, lalu buatkan aplikasi, website, sistem kantor, atau AI yang pas untuk usaha Anda. Coba dulu prototipenya, cocok baru lanjut.</span><span class="e">RakitdiLabs is both a consultancy and a build team. We help map your business problems, then build the apps, websites, office systems and AI solutions that replace scattered spreadsheets, overflowing chats and late reports. You try the prototype first, then decide.</span></p>
 <div class="cta">
 <a class="btn p wa" href="https://wa.me/6283172181333" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span class="i">Chat WhatsApp</span><span class="e">Chat on WhatsApp</span></a>
 <a class="btn g" href="#kasus"><span class="i">Lihat contoh kasus</span><span class="e">See examples</span></a>
@@ -173,7 +173,7 @@ h2{font-size:clamp(30px,4vw,44px)}
 </style>
 <section class="band" id="karya" style="border-top:1px solid var(--line)"><div class="w">
 <h2><span class="i">Beberapa proyek tim kami</span><span class="e">Some of our team's projects</span></h2>
-<p class="lead" style="margin-top:14px"><span class="i">Semua ini pernah digarap langsung oleh anggota tim kami. Demi privasi klien, nama, logo, dan datanya kami samarkan, dan sebagian gambar kami buat ulang sebagai ilustrasi.</span><span class="e">Real projects built by members of the Rakit Labs team. Client names, logos and data are masked, and some screens are redrawn as illustrations.</span></p>
+<p class="lead" style="margin-top:14px"><span class="i">Semua ini pernah digarap langsung oleh anggota tim kami. Demi privasi klien, nama, logo, dan datanya kami samarkan, dan sebagian gambar kami buat ulang sebagai ilustrasi.</span><span class="e">Real projects built by members of the RakitdiLabs team. Client names, logos and data are masked, and some screens are redrawn as illustrations.</span></p>
 <div class="karya">
 <article class="kr">
 <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="/img/shot-1.jpg" alt=""></div>
@@ -320,7 +320,7 @@ form .hint{font-size:13px;color:var(--mute)}
 <li><a class="cc" href="mailto:rakitdilab@gmail.com"><span class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span><span class="ct2"><small>Email</small><b>rakitdilab@gmail.com</b></span><span class="go" aria-hidden="true">&rarr;</span></a></li>
 <li><a class="cc" href="https://www.instagram.com/rakitdilabjaya/" target="_blank" rel="noopener"><span class="ci"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span><span class="ct2"><small>Instagram</small><b>@rakitdilabjaya</b></span><span class="go" aria-hidden="true">&rarr;</span></a></li>
 </ul>
-<div class="qr"><img src="/img/qr.png" alt="QR WhatsApp Rakit Labs"><p><b><span class="i">Lebih praktis dari HP</span><span class="e">Chat faster</span></b><span class="i">Pindai dengan kamera HP untuk langsung chat WhatsApp.</span><span class="e">Scan with your phone camera to chat on WhatsApp.</span></p></div>
+<div class="qr"><img src="/img/qr.png" alt="QR WhatsApp RakitdiLabs"><p><b><span class="i">Lebih praktis dari HP</span><span class="e">Chat faster</span></b><span class="i">Pindai dengan kamera HP untuk langsung chat WhatsApp.</span><span class="e">Scan with your phone camera to chat on WhatsApp.</span></p></div>
 </div>
 <form id="f" novalidate>
 <label for="f-name"><span class="i">Nama</span><span class="e">Name</span><input id="f-name" autocomplete="name"></label>
@@ -337,7 +337,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
 footer .w{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
 </style>
 <footer><div class="w">
-<p><b style="color:#fff">Rakit<span style="color:var(--yel)">Labs</span></b> · <span class="i">Konsultan teknologi · aplikasi, website, sistem bisnis, dan AI</span><span class="e">Technology consultants · apps, websites, business systems and AI</span></p>
+<p><b style="color:#fff">Rakitdi<span style="color:var(--yel)">Labs</span></b> · <span class="i">Konsultan teknologi · aplikasi, website, sistem bisnis, dan AI</span><span class="e">Technology consultants · apps, websites, business systems and AI</span></p>
 <p class="fc"><a href="https://wa.me/6283172181333" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> +62 831-7218-1333</a><a href="mailto:rakitdilab@gmail.com"><svg class="mi" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg> rakitdilab@gmail.com</a><a href="https://www.instagram.com/rakitdilabjaya/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @rakitdilabjaya</a></p>
 </div></footer>
 
@@ -493,7 +493,7 @@ const send = document.getElementById('f-send');
 const upd = () => {
   const g = id => document.getElementById(id).value.trim();
   const en = isEn();
-  const lines = [en ? 'Hello Rakit Labs,' : 'Halo Rakit Labs,'];
+  const lines = [en ? 'Hello RakitdiLabs,' : 'Halo RakitdiLabs,'];
   if (g('f-name')) lines.push((en ? 'Name: ' : 'Nama: ') + g('f-name'));
   if (g('f-biz')) lines.push((en ? 'Business: ' : 'Usaha: ') + g('f-biz'));
   lines.push((en ? 'Need: ' : 'Kebutuhan: ') + plain(sel.value));
